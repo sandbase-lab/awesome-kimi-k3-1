@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-71 Kimi K3.1 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with K3.1 on SandBase Lab. New to prompting K3.1? Start with the [prompt guide](prompt-guide.md).
+72 Kimi K3.1 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with K3.1 on SandBase Lab. New to prompting K3.1? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -11,7 +11,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Games](#game) (3)
 - [Product UI](#ui-demo) (2)
 - [Explainers](#explainer) (2)
-- [Tests & comparisons](#comparison) (46)
+- [Tests & comparisons](#comparison) (47)
 
 <a id="3d-scene"></a>
 
@@ -1299,4 +1299,15 @@ Astra kept it low-poly and still cracked the ice open behind it
 Kimi parked a block ship in a flat blue pool, then its own bow came apart in pieces 😭
 
 $7 got a film. $98 got a ship that sank itself 🧊
+```
+
+### A comparison of DeepSeek and Kimi models
+
+[@Sloemo_dzn](https://x.com/Sloemo_dzn/status/2126447608772362399) · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126447608772362399/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2126447608772362399?utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
+
+```text
+Heres another comparison of Deepseek v4.1 flash 1017 and Kimi k3.1 pro on @gmi_cloud using my skill isom3trics with the prompt "set goal and make me a mini data center"
+
+left is deepseek v4.1 flash 1017 which costed 0.39$ .
+right is kimi k3.1 pro which costed 3.49$ .
 ```

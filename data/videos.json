@@ -1022,24 +1022,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113691197189525853"
  },
  {
-  "id": "2113693742163218695",
-  "title": "A promo video generated from one prompt",
-  "title_zh": "由单句提示词生成的完整宣传视频",
-  "category": "launch-film",
-  "author": {
-   "handle": "renoiseai",
-   "name": "Renoise"
-  },
-  "postUrl": "https://x.com/renoiseai/status/2113693742163218695",
-  "createdAt": "2026-10-23T18:07:13.000Z",
-  "durationMs": 30000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113693742163218695/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113693742163218695/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113693742163218695"
- },
- {
   "id": "2113694080014356760",
   "title": "Interactive folding phone webpage built with Blender",
   "title_zh": "基于 Blender 打造的可交互折叠屏手机网页",
@@ -7269,5 +7251,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126387642757439722/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2126387642757439722"
+ },
+ {
+  "id": "2126447608772362399",
+  "title": "A comparison of DeepSeek and Kimi models",
+  "title_zh": "DeepSeek与Kimi模型生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Sloemo_dzn",
+   "name": "Sloemo"
+  },
+  "postUrl": "https://x.com/Sloemo_dzn/status/2126447608772362399",
+  "createdAt": "2026-11-27T22:46:32.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126447608772362399/video.mp4",
+  "promptShared": true,
+  "promptText": "Heres another comparison of Deepseek v4.1 flash 1017 and Kimi k3.1 pro on @gmi_cloud using my skill isom3trics with the prompt \"set goal and make me a mini data center\"\n\nleft is deepseek v4.1 flash 1017 which costed 0.39$ .\nright is kimi k3.1 pro which costed 3.49$ .",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126447608772362399/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2126447608772362399"
  }
 ]

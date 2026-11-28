@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 71 条 Kimi K3.1 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 K3.1 一键 **复刻**。第一次写 K3.1 提示词？先看 [提示词写法](prompt-guide.md)。
+共 72 条 Kimi K3.1 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 K3.1 一键 **复刻**。第一次写 K3.1 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -11,7 +11,7 @@
 - [游戏](#game) (3)
 - [产品界面](#ui-demo) (2)
 - [讲解](#explainer) (2)
-- [测试对比](#comparison) (46)
+- [测试对比](#comparison) (47)
 
 <a id="3d-scene"></a>
 
@@ -1299,4 +1299,15 @@ Astra kept it low-poly and still cracked the ice open behind it
 Kimi parked a block ship in a flat blue pool, then its own bow came apart in pieces 😭
 
 $7 got a film. $98 got a ship that sank itself 🧊
+```
+
+### DeepSeek与Kimi模型生成效果对比
+
+[@Sloemo_dzn](https://x.com/Sloemo_dzn/status/2126447608772362399) · [观看](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126447608772362399/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2126447608772362399?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
+
+```text
+Heres another comparison of Deepseek v4.1 flash 1017 and Kimi k3.1 pro on @gmi_cloud using my skill isom3trics with the prompt "set goal and make me a mini data center"
+
+left is deepseek v4.1 flash 1017 which costed 0.39$ .
+right is kimi k3.1 pro which costed 3.49$ .
 ```
