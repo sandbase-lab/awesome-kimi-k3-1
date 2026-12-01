@@ -3461,24 +3461,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114471220687286425"
  },
  {
-  "id": "2114529949809791256",
-  "title": "Interactive 3D V8 engine comparison in Three.js",
-  "title_zh": "Three.js 交互式 3D V8 发动机对比",
-  "category": "comparison",
-  "author": {
-   "handle": "BlockInsight214",
-   "name": "王小庄"
-  },
-  "postUrl": "https://x.com/BlockInsight214/status/2114529949809791256",
-  "createdAt": "2026-10-26T01:30:00.000Z",
-  "durationMs": 19723,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114529949809791256/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114529949809791256/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114529949809791256"
- },
- {
   "id": "2114543806464823449",
   "title": "AI launch video created using Claude workflow",
   "title_zh": "利用Claude工作流生成的发布视频",
@@ -4245,24 +4227,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2115427682746089475"
  },
  {
-  "id": "2115430328538181787",
-  "title": "Slalom ski run game with varying moods",
-  "title_zh": "多重氛围的滑雪回转赛道演示",
-  "category": "game",
-  "author": {
-   "handle": "davidliyangbing",
-   "name": "David Li | CEO @ SandBaseAI"
-  },
-  "postUrl": "https://x.com/davidliyangbing/status/2115430328538181787",
-  "createdAt": "2026-10-28T13:07:47.000Z",
-  "durationMs": 60000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2115430328538181787/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2115430328538181787/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2115430328538181787"
- },
- {
   "id": "2115444940448702704",
   "title": "Comparing frontier models building a 3D supercar",
   "title_zh": "前沿模型构建3D超跑能力对比",
@@ -4678,24 +4642,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2116429103645806643"
  },
  {
-  "id": "2116485953225400363",
-  "title": "Interactive 3D space generated from single image",
-  "title_zh": "基于单张图片生成的交互式3D空间",
-  "category": "3d-scene",
-  "author": {
-   "handle": "KimiAI_Studio",
-   "name": "Kimi AI Studio"
-  },
-  "postUrl": "https://x.com/KimiAI_Studio/status/2116485953225400363",
-  "createdAt": "2026-10-31T11:02:28.000Z",
-  "durationMs": 35000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2116485953225400363/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2116485953225400363/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2116485953225400363"
- },
- {
   "id": "2116558404487446869",
   "title": "Interactive pixel art volleyball 3D scene",
   "title_zh": "像素风排球交互式3D场景",
@@ -4896,24 +4842,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117354881950650743/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117354881950650743"
- },
- {
-  "id": "2117449451706970216",
-  "title": "Playable sci-fi FPS game generated from design document",
-  "title_zh": "AI智能体根据设计文档生成的科幻FPS游戏",
-  "category": "game",
-  "author": {
-   "handle": "coding_xiaoguo",
-   "name": "zacard.eth⭕️☢️"
-  },
-  "postUrl": "https://x.com/coding_xiaoguo/status/2117449451706970216",
-  "createdAt": "2026-11-03T02:51:04.000Z",
-  "durationMs": 35000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117449451706970216/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117449451706970216/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117449451706970216"
  },
  {
   "id": "2117564658953675051",
@@ -5457,24 +5385,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119099723588001901"
  },
  {
-  "id": "2119113924855402954",
-  "title": "Phone use benchmark between two models",
-  "title_zh": "手机操作能力基准对比测试",
-  "category": "comparison",
-  "author": {
-   "handle": "coastyai",
-   "name": "CoArena (YC S26)"
-  },
-  "postUrl": "https://x.com/coastyai/status/2119113924855402954",
-  "createdAt": "2026-11-07T17:05:05.000Z",
-  "durationMs": 16000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119113924855402954/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119113924855402954/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119113924855402954"
- },
- {
   "id": "2119139816608616756",
   "title": "Animation loop generated in a single HTML file",
   "title_zh": "单个HTML文件生成的循环动画",
@@ -5870,25 +5780,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120222728707776595/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2120222728707776595"
- },
- {
-  "id": "2120242376769736971",
-  "title": "Fire truck at burning building across four models",
-  "title_zh": "四款AI生成着火建筑前的消防车对比",
-  "category": "comparison",
-  "author": {
-   "handle": "Ai_Raptor_Ai",
-   "name": "Raptor"
-  },
-  "postUrl": "https://x.com/Ai_Raptor_Ai/status/2120242376769736971",
-  "createdAt": "2026-11-10T19:49:09.000Z",
-  "durationMs": 8000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120242376769736971/video.mp4",
-  "promptShared": true,
-  "promptText": "Holy f*cking sh*t \n\nGave 4 AIs the exact same prompt: “a fire truck at a burning building, night, sirens on” 🚒🔥\n\nThe results:\n\n Opus 5.5, $41\nWet asphalt reflections, flashing sirens, smoke you can almost smell. Looks like a movie still.\n Fable 5.5, $36\nNearly as good, and it was the only one that added firefighters spraying water. Nobody asked it to.\n\n Kimi K3.1, $112\nLow-poly truck, cartoon fire. The most expensive one looks like a mobile game ad.\n GPT-6 Astra, $9\nBuilt the whole thing out of blocks. Cheapest, fastest, and somehow it remembered a fire hydrant.\n\nThe price gap between best and worst: 2.7x. In the wrong direction.\nWhich one would you actually use? \n\nThe most expensive one lost 💀",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120242376769736971/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2120242376769736971"
  },
  {
   "id": "2120451857135104192",
@@ -7270,5 +7161,116 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126447608772362399/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2126447608772362399"
+ },
+ {
+  "id": "2126894206937714995",
+  "title": "Off-road truck driving through a desert canyon",
+  "title_zh": "越野卡车穿越沙漠峡谷",
+  "category": "comparison",
+  "author": {
+   "handle": "socialwithrehan",
+   "name": "Rehan Tahir"
+  },
+  "postUrl": "https://x.com/socialwithrehan/status/2126894206937714995",
+  "createdAt": "2026-11-29T04:21:09.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126894206937714995/video.mp4",
+  "promptShared": true,
+  "promptText": "4 AI MODELS. ONE OFF-ROAD TRUCK CHALLENGE. 🚛🔥\n\nI gave Fable 5.2, GPT-6 Astra, Kimi K3.1, and Claude Code the exact same challenge:\n\nBuild an off-road truck driving through a desert canyon.\n\nThe results were wild 😂\n\n🏆 Fable 5.2 — Cinematic visuals, moving truck, flying dust, and detailed terrain.\n\n🥈 GPT-6 Astra — Impressive visuals, but couldn't quite match Fable.\n\n🥉 Kimi K3.1 — A completely different low-poly interpretation.\n\n💀 Claude Code — Let's just say the truck needs some serious help. 😂\n\nSame prompt. Four different results.\n\nWhich model wins this challenge?\n\n#AI #AIGeneration #Fable52 #GPT6 #Kimi",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126894206937714995/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2126894206937714995"
+ },
+ {
+  "id": "2127086350952452412",
+  "title": "Loading Kimi K3.1 Pro across four Macs",
+  "title_zh": "在四台Mac上加载Kimi K3.1 Pro",
+  "category": "explainer",
+  "author": {
+   "handle": "ciruai",
+   "name": "Ciru.ai - Crown 👑"
+  },
+  "postUrl": "https://x.com/ciruai/status/2127086350952452412",
+  "createdAt": "2026-11-29T17:04:40.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127086350952452412/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127086350952452412/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127086350952452412"
+ },
+ {
+  "id": "2127424451851829453",
+  "title": "AI chess match between two LLMs",
+  "title_zh": "两大语言模型之间的国际象棋对弈",
+  "category": "game",
+  "author": {
+   "handle": "Leapofcode",
+   "name": "Gaurav"
+  },
+  "postUrl": "https://x.com/Leapofcode/status/2127424451851829453",
+  "createdAt": "2026-11-30T15:28:09.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127424451851829453/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127424451851829453/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127424451851829453"
+ },
+ {
+  "id": "2127464086233649263",
+  "title": "Automated cybersecurity audit workflow demo",
+  "title_zh": "网络安全自动化审计工作流演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "tomi204",
+   "name": "tomi204"
+  },
+  "postUrl": "https://x.com/tomi204/status/2127464086233649263",
+  "createdAt": "2026-11-30T18:05:39.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127464086233649263/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127464086233649263/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127464086233649263"
+ },
+ {
+  "id": "2127479926085362078",
+  "title": "Arctic icebreaker scene comparison across models",
+  "title_zh": "多模型生成北极破冰船场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xSatoshiv",
+   "name": "Satoshi"
+  },
+  "postUrl": "https://x.com/0xSatoshiv/status/2127479926085362078",
+  "createdAt": "2026-11-30T19:08:35.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127479926085362078/video.mp4",
+  "promptShared": true,
+  "promptText": "holy f*ck... Claude Code paid $104 for an icebreaker the size of a bath toy\n\nGPT 6 Astra vs Kimi K3.1 vs Blender MCP vs Claude 3.7 Sonnet\none prompt: an icebreaker forcing its way through the Arctic\n\n#1 GPT 6 Astra · $12 · 3 mins\n#2 Kimi K3.1 · $41 · 11 mins\n#3 Blender MCP · $68 · 20 mins\n#4 Claude 3.7 Sonnet · $104 · 28 mins\n\nAstra won on value: a clean low-poly bow pushing through chunky ice, done in 3 minutes for $12\n\nKimi went realistic, a pink dusk sky and cracks running across the ice ahead of the hull\n\nBlender MCP built the blockbuster: northern lights overhead, ice slabs shattering, spray bursting off the bow. it just cost almost 6x more\n\nSonnet parked a tiny boxy ship far away in a grey puddle, surrounded by flat white discs 😭\n\n$12 got the job done. $104 got a bath toy 🧊",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127479926085362078/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127479926085362078"
+ },
+ {
+  "id": "2127824088123207897",
+  "title": "Lighthouse in a storm generated across models",
+  "title_zh": "多模型生成风暴中悬崖灯塔对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xSatoshiv",
+   "name": "Satoshi"
+  },
+  "postUrl": "https://x.com/0xSatoshiv/status/2127824088123207897",
+  "createdAt": "2026-12-01T17:56:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127824088123207897/video.mp4",
+  "promptShared": true,
+  "promptText": "holy f*ck... Claude Code built the most realistic lighthouse here and still finished dead last\n\nBlender MCP vs GPT 6 Astra vs Kimi K3.1 vs Claude Code\none prompt: a lighthouse on a cliff in a storm\n\n#1 Blender MCP · $68 · 20 mins\n#2 GPT 6 Astra · $41 · 11 mins\n#3 Kimi K3.1 · $12 · 3 mins\n#4 Claude Code · $104 · 28 mins\n\nBlender MCP made the storm itself: night, sideways rain, the beam sweeping the dark, waves exploding over the rocks\n\nAstra went stylized, paper-like waves curling under a deep blue night sky\n\nKimi did a grey low-poly cliff with one big splash, the cheapest and fastest of the four\n\nClaude Code nailed the realism: keeper's cottage, iron railing, surf pounding the base. it just took 28 minutes and $104 😭\n\nrealism is great until it costs as much as 9 Kimi runs \n\nread full Motion Engineering Bellow ↓",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127824088123207897/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127824088123207897"
  }
 ]

@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-72 Kimi K3.1 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with K3.1 on SandBase Lab. New to prompting K3.1? Start with the [prompt guide](prompt-guide.md).
+74 Kimi K3.1 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with K3.1 on SandBase Lab. New to prompting K3.1? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -11,7 +11,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Games](#game) (3)
 - [Product UI](#ui-demo) (2)
 - [Explainers](#explainer) (2)
-- [Tests & comparisons](#comparison) (47)
+- [Tests & comparisons](#comparison) (49)
 
 <a id="3d-scene"></a>
 
@@ -1067,33 +1067,6 @@ DeepSeek V4.1 Flash 1017 >  Kimi K3.1 Pro >  Hy4 > Hy4 Preview
 对比见下方👇 你们心目中的排名是什么
 ```
 
-### Fire truck at burning building across four models
-
-[@Ai_Raptor_Ai](https://x.com/Ai_Raptor_Ai/status/2120242376769736971) · 0:08 · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120242376769736971/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2120242376769736971?utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
-
-```text
-Holy f*cking sh*t 
-
-Gave 4 AIs the exact same prompt: “a fire truck at a burning building, night, sirens on” 🚒🔥
-
-The results:
-
- Opus 5.5, $41
-Wet asphalt reflections, flashing sirens, smoke you can almost smell. Looks like a movie still.
- Fable 5.5, $36
-Nearly as good, and it was the only one that added firefighters spraying water. Nobody asked it to.
-
- Kimi K3.1, $112
-Low-poly truck, cartoon fire. The most expensive one looks like a mobile game ad.
- GPT-6 Astra, $9
-Built the whole thing out of blocks. Cheapest, fastest, and somehow it remembered a fire hydrant.
-
-The price gap between best and worst: 2.7x. In the wrong direction.
-Which one would you actually use? 
-
-The most expensive one lost 💀
-```
-
 ### Steam locomotive plowing snow model comparison
 
 [@0xKenny1st](https://x.com/0xKenny1st/status/2121330807042138146) · 0:10 · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2121330807042138146/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2121330807042138146?utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
@@ -1310,4 +1283,86 @@ Heres another comparison of Deepseek v4.1 flash 1017 and Kimi k3.1 pro on @gmi_c
 
 left is deepseek v4.1 flash 1017 which costed 0.39$ .
 right is kimi k3.1 pro which costed 3.49$ .
+```
+
+### Off-road truck driving through a desert canyon
+
+[@socialwithrehan](https://x.com/socialwithrehan/status/2126894206937714995) · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2126894206937714995/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2126894206937714995?utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
+
+```text
+4 AI MODELS. ONE OFF-ROAD TRUCK CHALLENGE. 🚛🔥
+
+I gave Fable 5.2, GPT-6 Astra, Kimi K3.1, and Claude Code the exact same challenge:
+
+Build an off-road truck driving through a desert canyon.
+
+The results were wild 😂
+
+🏆 Fable 5.2 — Cinematic visuals, moving truck, flying dust, and detailed terrain.
+
+🥈 GPT-6 Astra — Impressive visuals, but couldn't quite match Fable.
+
+🥉 Kimi K3.1 — A completely different low-poly interpretation.
+
+💀 Claude Code — Let's just say the truck needs some serious help. 😂
+
+Same prompt. Four different results.
+
+Which model wins this challenge?
+
+#AI #AIGeneration #Fable52 #GPT6 #Kimi
+```
+
+### Arctic icebreaker scene comparison across models
+
+[@0xSatoshiv](https://x.com/0xSatoshiv/status/2127479926085362078) · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127479926085362078/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127479926085362078?utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
+
+```text
+holy f*ck... Claude Code paid $104 for an icebreaker the size of a bath toy
+
+GPT 6 Astra vs Kimi K3.1 vs Blender MCP vs Claude 3.7 Sonnet
+one prompt: an icebreaker forcing its way through the Arctic
+
+#1 GPT 6 Astra · $12 · 3 mins
+#2 Kimi K3.1 · $41 · 11 mins
+#3 Blender MCP · $68 · 20 mins
+#4 Claude 3.7 Sonnet · $104 · 28 mins
+
+Astra won on value: a clean low-poly bow pushing through chunky ice, done in 3 minutes for $12
+
+Kimi went realistic, a pink dusk sky and cracks running across the ice ahead of the hull
+
+Blender MCP built the blockbuster: northern lights overhead, ice slabs shattering, spray bursting off the bow. it just cost almost 6x more
+
+Sonnet parked a tiny boxy ship far away in a grey puddle, surrounded by flat white discs 😭
+
+$12 got the job done. $104 got a bath toy 🧊
+```
+
+### Lighthouse in a storm generated across models
+
+[@0xSatoshiv](https://x.com/0xSatoshiv/status/2127824088123207897) · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127824088123207897/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127824088123207897?utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
+
+```text
+holy f*ck... Claude Code built the most realistic lighthouse here and still finished dead last
+
+Blender MCP vs GPT 6 Astra vs Kimi K3.1 vs Claude Code
+one prompt: a lighthouse on a cliff in a storm
+
+#1 Blender MCP · $68 · 20 mins
+#2 GPT 6 Astra · $41 · 11 mins
+#3 Kimi K3.1 · $12 · 3 mins
+#4 Claude Code · $104 · 28 mins
+
+Blender MCP made the storm itself: night, sideways rain, the beam sweeping the dark, waves exploding over the rocks
+
+Astra went stylized, paper-like waves curling under a deep blue night sky
+
+Kimi did a grey low-poly cliff with one big splash, the cheapest and fastest of the four
+
+Claude Code nailed the realism: keeper's cottage, iron railing, surf pounding the base. it just took 28 minutes and $104 😭
+
+realism is great until it costs as much as 9 Kimi runs 
+
+read full Motion Engineering Bellow ↓
 ```
