@@ -6506,24 +6506,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124335316676833489"
  },
  {
-  "id": "2124376646212096144",
-  "title": "Gamified educational video game with AI NPCs",
-  "title_zh": "具有AI NPC的游戏化教育视频游戏",
-  "category": "game",
-  "author": {
-   "handle": "dobbjs",
-   "name": "jesse"
-  },
-  "postUrl": "https://x.com/dobbjs/status/2124376646212096144",
-  "createdAt": "2026-11-22T05:37:16.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124376646212096144/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124376646212096144/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124376646212096144"
- },
- {
   "id": "2124402751908303016",
   "title": "Racing AI models on Wikipedia game",
   "title_zh": "在维基百科游戏中进行的AI模型竞速",
@@ -6540,24 +6522,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124402751908303016/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124402751908303016"
- },
- {
-  "id": "2124440422848385508",
-  "title": "Interactive story steering interface without chat boxes",
-  "title_zh": "无对话框的交互式故事引导界面",
-  "category": "ui-demo",
-  "author": {
-   "handle": "1LifeInMotion",
-   "name": "Graeme Provan"
-  },
-  "postUrl": "https://x.com/1LifeInMotion/status/2124440422848385508",
-  "createdAt": "2026-11-22T09:50:41.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124440422848385508/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124440422848385508/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124440422848385508"
  },
  {
   "id": "2124465469461540903",
@@ -6649,24 +6613,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124504351662354859/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124504351662354859"
- },
- {
-  "id": "2124514556106178992",
-  "title": "AI playing an RPG Maker game directly",
-  "title_zh": "AI直接操控游玩RPG Maker游戏",
-  "category": "game",
-  "author": {
-   "handle": "Sakurajima71035",
-   "name": "Asuka"
-  },
-  "postUrl": "https://x.com/Sakurajima71035/status/2124514556106178992",
-  "createdAt": "2026-11-22T14:45:16.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124514556106178992/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124514556106178992/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124514556106178992"
  },
  {
   "id": "2124519902383923614",
@@ -6776,24 +6722,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124549343315194130/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124549343315194130"
- },
- {
-  "id": "2124550782863458604",
-  "title": "Live AI roasting demo during Minecraft gameplay",
-  "title_zh": "Minecraft游戏过程中的AI实时吐槽演示",
-  "category": "game",
-  "author": {
-   "handle": "SilentHacks0",
-   "name": "haruka"
-  },
-  "postUrl": "https://x.com/SilentHacks0/status/2124550782863458604",
-  "createdAt": "2026-11-22T17:09:13.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124550782863458604/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124550782863458604/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124550782863458604"
  },
  {
   "id": "2124555986589679913",
@@ -7272,5 +7200,77 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127824088123207897/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127824088123207897"
+ },
+ {
+  "id": "2127926661362704552",
+  "title": "Stone fountain comparison between Ergo and Kimi K3.1 Pro",
+  "title_zh": "Ergo与Kimi K3.1 Pro石喷泉生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Intelligence_ai",
+   "name": "Intelligence (DesignArena)"
+  },
+  "postUrl": "https://x.com/Intelligence_ai/status/2127926661362704552",
+  "createdAt": "2026-12-02T00:43:45.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127926661362704552/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127926661362704552/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127926661362704552"
+ },
+ {
+  "id": "2128051555739807746",
+  "title": "Recreating Steamboat Willie opening in code across four AI models",
+  "title_zh": "四款AI模型代码复刻汽船威利片头效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "TypingMindApp",
+   "name": "TypingMind"
+  },
+  "postUrl": "https://x.com/TypingMindApp/status/2128051555739807746",
+  "createdAt": "2026-12-02T09:00:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128051555739807746/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128051555739807746/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128051555739807746"
+ },
+ {
+  "id": "2128076360539074591",
+  "title": "Cyberattack simulation visual generated with Kimi K3.1 Pro",
+  "title_zh": "Kimi K3.1 Pro生成的网络攻击模拟视觉",
+  "category": "data-viz",
+  "author": {
+   "handle": "dealignai",
+   "name": "dealign.ai"
+  },
+  "postUrl": "https://x.com/dealignai/status/2128076360539074591",
+  "createdAt": "2026-12-02T10:38:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128076360539074591/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128076360539074591/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128076360539074591"
+ },
+ {
+  "id": "2128196808031756799",
+  "title": "Recreating glowing hello animation into code across three models",
+  "title_zh": "三款AI模型复刻发光hello文字动效代码对比",
+  "category": "comparison",
+  "author": {
+   "handle": "21st_dev",
+   "name": "21st"
+  },
+  "postUrl": "https://x.com/21st_dev/status/2128196808031756799",
+  "createdAt": "2026-12-02T18:37:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196808031756799/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196808031756799/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128196808031756799"
  }
 ]
