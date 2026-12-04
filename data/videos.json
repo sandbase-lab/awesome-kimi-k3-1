@@ -6560,25 +6560,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124480635633053710"
  },
  {
-  "id": "2124487571720085536",
-  "title": "Agent finding Secret Santa gifts in real time",
-  "title_zh": "快速挑选圣诞礼物的智能体演示",
-  "category": "ui-demo",
-  "author": {
-   "handle": "iaencorto",
-   "name": "Carlos Lara"
-  },
-  "postUrl": "https://x.com/iaencorto/status/2124487571720085536",
-  "createdAt": "2026-11-22T12:58:02.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124487571720085536/video.mp4",
-  "promptShared": true,
-  "promptText": "This is Kai. Kai forgot the Secret Santa gift.\n\nOne OpenClaw agent, Kimi K3.1 Pro on @Cerebras at up to 1,126 tokens/s: five real, in-stock gifts in 16.6 s. Same model elsewhere: 43 s.\n\nWrite-up + prompts: https://github.com/LaraArias/this-is-kai\n#KimiOnCerebras @Kimi_Moonshot",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124487571720085536/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124487571720085536"
- },
- {
   "id": "2124498991458996547",
   "title": "Afya Guide healthcare prototype built with Kimi",
   "title_zh": "基于Kimi构建的Afya Guide医疗原型",
@@ -7164,25 +7145,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127464086233649263"
  },
  {
-  "id": "2127479926085362078",
-  "title": "Arctic icebreaker scene comparison across models",
-  "title_zh": "多模型生成北极破冰船场景对比",
-  "category": "comparison",
-  "author": {
-   "handle": "0xSatoshiv",
-   "name": "Satoshi"
-  },
-  "postUrl": "https://x.com/0xSatoshiv/status/2127479926085362078",
-  "createdAt": "2026-11-30T19:08:35.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127479926085362078/video.mp4",
-  "promptShared": true,
-  "promptText": "holy f*ck... Claude Code paid $104 for an icebreaker the size of a bath toy\n\nGPT 6 Astra vs Kimi K3.1 vs Blender MCP vs Claude 3.7 Sonnet\none prompt: an icebreaker forcing its way through the Arctic\n\n#1 GPT 6 Astra · $12 · 3 mins\n#2 Kimi K3.1 · $41 · 11 mins\n#3 Blender MCP · $68 · 20 mins\n#4 Claude 3.7 Sonnet · $104 · 28 mins\n\nAstra won on value: a clean low-poly bow pushing through chunky ice, done in 3 minutes for $12\n\nKimi went realistic, a pink dusk sky and cracks running across the ice ahead of the hull\n\nBlender MCP built the blockbuster: northern lights overhead, ice slabs shattering, spray bursting off the bow. it just cost almost 6x more\n\nSonnet parked a tiny boxy ship far away in a grey puddle, surrounded by flat white discs 😭\n\n$12 got the job done. $104 got a bath toy 🧊",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127479926085362078/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127479926085362078"
- },
- {
   "id": "2127824088123207897",
   "title": "Lighthouse in a storm generated across models",
   "title_zh": "多模型生成风暴中悬崖灯塔对比",
@@ -7254,6 +7216,44 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128076360539074591/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128076360539074591"
+ },
+ {
+  "id": "2128142446399787230",
+  "title": "A sailing ship rushing through a collapsing arch",
+  "title_zh": "帆船穿过坍塌石拱门场景模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "DarkFactorr",
+   "name": "Dark Factor"
+  },
+  "postUrl": "https://x.com/DarkFactorr/status/2128142446399787230",
+  "createdAt": "2026-12-02T15:01:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128142446399787230/video.mp4",
+  "promptShared": true,
+  "promptText": "the cheapest model in this test made the best shot and it was not even close\n\nsame scene for all four: a sailing ship rushing through a stone arch while the arch collapses behind it, rocks falling, the sea exploding\n\n1. Fable 5.2: $7.93, 3 minutes. full rigging, glowing sunset, spray hitting the hull\n2. Opus 5.5: $26.75, 8.9 minutes. almost the same picture, three times the price\n3. GPT-6 Astra: $53.50, 16.8 minutes. the ship is there, the details are not\n4. Kimi K3.1: $95.12, 25.8 minutes. flat boxes for sails, looks like a 2010 browser game\n\nthe slowest and most expensive run gave the worst result. the fastest and cheapest gave the best one\n\n12 times cheaper, 8 times faster, better picture\n\nwhich one are you still paying for?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128142446399787230/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128142446399787230"
+ },
+ {
+  "id": "2128196057456611655",
+  "title": "Yellow submarine exploring a coral reef across four models",
+  "title_zh": "四款模型生成黄色潜水艇探索珊瑚礁效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xSatoshiv",
+   "name": "Satoshi"
+  },
+  "postUrl": "https://x.com/0xSatoshiv/status/2128196057456611655",
+  "createdAt": "2026-12-02T18:34:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196057456611655/video.mp4",
+  "promptShared": true,
+  "promptText": "holy f*ck... GPT 6 Astra paid $104 for the best-looking submarine of the four and still sank to last place 😭\n\nBlender MCP vs Kimi K3.1 vs Claude Code vs GPT 6 Astra\none prompt: a yellow submarine exploring a coral reef\n\n#1 Blender MCP · $68 · 20 mins\n#2 Kimi K3.1 · $41 · 11 mins\n#3 Claude Code · $12 · 3 mins\n#4 GPT 6 Astra · $104 · 28 mins\n\nBlender MCP dove into a nature documentary: sunbeams through the water, bubbles rising, schools of fish, the propeller kicking sand off the seabed\n\nKimi made a chunky yellow sub drifting over a field of little pyramid corals\n\nClaude Code built a moody low-poly reef with origami fish and a spinning propeller, the cheapest run by far\n\nAstra went full realism: glass dome cockpit, a crane on the deck, fish gliding past the hull. the meter stopped at $104 after 28 minutes\n\nthe reef was gorgeous. the bill sank it 🐠",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196057456611655/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128196057456611655"
  },
  {
   "id": "2128196808031756799",

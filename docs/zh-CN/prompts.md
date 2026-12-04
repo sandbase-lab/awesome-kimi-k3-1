@@ -9,9 +9,9 @@
 - [3D 场景](#3d-scene) (12)
 - [动效](#motion-graphics) (6)
 - [游戏](#game) (3)
-- [产品界面](#ui-demo) (2)
+- [产品界面](#ui-demo) (1)
 - [讲解](#explainer) (2)
-- [测试对比](#comparison) (49)
+- [测试对比](#comparison) (50)
 
 <a id="3d-scene"></a>
 
@@ -342,19 +342,6 @@ Code: https://github.com/JimmyOgb/Kimi-k3.1_Pro
 <a id="ui-demo"></a>
 
 ## 产品界面
-
-### 快速挑选圣诞礼物的智能体演示
-
-[@iaencorto](https://x.com/iaencorto/status/2124487571720085536) · [观看](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2124487571720085536/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2124487571720085536?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
-
-```text
-This is Kai. Kai forgot the Secret Santa gift.
-
-One OpenClaw agent, Kimi K3.1 Pro on @Cerebras at up to 1,126 tokens/s: five real, in-stock gifts in 16.6 s. Same model elsewhere: 43 s.
-
-Write-up + prompts: https://github.com/LaraArias/this-is-kai
-#KimiOnCerebras @Kimi_Moonshot
-```
 
 ### 高速搜索家庭礼物的AI购物智能体
 
@@ -1313,32 +1300,6 @@ Which model wins this challenge?
 #AI #AIGeneration #Fable52 #GPT6 #Kimi
 ```
 
-### 多模型生成北极破冰船场景对比
-
-[@0xSatoshiv](https://x.com/0xSatoshiv/status/2127479926085362078) · [观看](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127479926085362078/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127479926085362078?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
-
-```text
-holy f*ck... Claude Code paid $104 for an icebreaker the size of a bath toy
-
-GPT 6 Astra vs Kimi K3.1 vs Blender MCP vs Claude 3.7 Sonnet
-one prompt: an icebreaker forcing its way through the Arctic
-
-#1 GPT 6 Astra · $12 · 3 mins
-#2 Kimi K3.1 · $41 · 11 mins
-#3 Blender MCP · $68 · 20 mins
-#4 Claude 3.7 Sonnet · $104 · 28 mins
-
-Astra won on value: a clean low-poly bow pushing through chunky ice, done in 3 minutes for $12
-
-Kimi went realistic, a pink dusk sky and cracks running across the ice ahead of the hull
-
-Blender MCP built the blockbuster: northern lights overhead, ice slabs shattering, spray bursting off the bow. it just cost almost 6x more
-
-Sonnet parked a tiny boxy ship far away in a grey puddle, surrounded by flat white discs 😭
-
-$12 got the job done. $104 got a bath toy 🧊
-```
-
 ### 多模型生成风暴中悬崖灯塔对比
 
 [@0xSatoshiv](https://x.com/0xSatoshiv/status/2127824088123207897) · [观看](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127824088123207897/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127824088123207897?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
@@ -1365,4 +1326,51 @@ Claude Code nailed the realism: keeper's cottage, iron railing, surf pounding th
 realism is great until it costs as much as 9 Kimi runs 
 
 read full Motion Engineering Bellow ↓
+```
+
+### 帆船穿过坍塌石拱门场景模型对比
+
+[@DarkFactorr](https://x.com/DarkFactorr/status/2128142446399787230) · [观看](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128142446399787230/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128142446399787230?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
+
+```text
+the cheapest model in this test made the best shot and it was not even close
+
+same scene for all four: a sailing ship rushing through a stone arch while the arch collapses behind it, rocks falling, the sea exploding
+
+1. Fable 5.2: $7.93, 3 minutes. full rigging, glowing sunset, spray hitting the hull
+2. Opus 5.5: $26.75, 8.9 minutes. almost the same picture, three times the price
+3. GPT-6 Astra: $53.50, 16.8 minutes. the ship is there, the details are not
+4. Kimi K3.1: $95.12, 25.8 minutes. flat boxes for sails, looks like a 2010 browser game
+
+the slowest and most expensive run gave the worst result. the fastest and cheapest gave the best one
+
+12 times cheaper, 8 times faster, better picture
+
+which one are you still paying for?
+```
+
+### 四款模型生成黄色潜水艇探索珊瑚礁效果对比
+
+[@0xSatoshiv](https://x.com/0xSatoshiv/status/2128196057456611655) · [观看](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196057456611655/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128196057456611655?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-kimi-k3-1&utm_content=prompt-index)
+
+```text
+holy f*ck... GPT 6 Astra paid $104 for the best-looking submarine of the four and still sank to last place 😭
+
+Blender MCP vs Kimi K3.1 vs Claude Code vs GPT 6 Astra
+one prompt: a yellow submarine exploring a coral reef
+
+#1 Blender MCP · $68 · 20 mins
+#2 Kimi K3.1 · $41 · 11 mins
+#3 Claude Code · $12 · 3 mins
+#4 GPT 6 Astra · $104 · 28 mins
+
+Blender MCP dove into a nature documentary: sunbeams through the water, bubbles rising, schools of fish, the propeller kicking sand off the seabed
+
+Kimi made a chunky yellow sub drifting over a field of little pyramid corals
+
+Claude Code built a moody low-poly reef with origami fish and a spinning propeller, the cheapest run by far
+
+Astra went full realism: glass dome cockpit, a crane on the deck, fish gliding past the hull. the meter stopped at $104 after 28 minutes
+
+the reef was gorgeous. the bill sank it 🐠
 ```
