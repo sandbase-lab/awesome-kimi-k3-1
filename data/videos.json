@@ -439,25 +439,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113297716667371646"
  },
  {
-  "id": "2113299432485843308",
-  "title": "Pelican riding a bicycle drawn in SVG code",
-  "title_zh": "SVG代码绘制的骑自行车鹈鹕",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "AndyL5cc",
-   "name": "Andy L"
-  },
-  "postUrl": "https://x.com/AndyL5cc/status/2113299432485843308",
-  "createdAt": "2026-10-22T16:00:22.000Z",
-  "durationMs": 12823,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113299432485843308/video.mp4",
-  "promptShared": true,
-  "promptText": "哇靠，Code Arena 又冒出一个神秘模型！\n\n代号 Kibitz，不少人猜测它就是即将发布的 Kimi 新模型！\n\n网友给它出了一道题：\n\n“用 SVG 代码画一只骑自行车的鹈鹕，细节越丰富越好。” \n\n这效果，看着还真有点东西！🤣",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113299432485843308/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113299432485843308"
- },
- {
   "id": "2113302979046744220",
   "title": "A 3D voxel pagoda generated with lighting",
   "title_zh": "Qwen4生成的3D像素宝塔效果",
@@ -1603,24 +1584,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113717949811032357"
  },
  {
-  "id": "2113721825309945895",
-  "title": "A 3D glass apple floating in space",
-  "title_zh": "太空中漂浮的 3D 玻璃苹果",
-  "category": "3d-scene",
-  "author": {
-   "handle": "Lyelac_",
-   "name": "Lilac"
-  },
-  "postUrl": "https://x.com/Lyelac_/status/2113721825309945895",
-  "createdAt": "2026-10-23T19:58:48.000Z",
-  "durationMs": 30300,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113721825309945895/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113721825309945895/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113721825309945895"
- },
- {
   "id": "2113722581610033330",
   "title": "Browser-based Minecraft game comparison",
   "title_zh": "网页版我的世界游戏生成对比",
@@ -1892,24 +1855,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113751620014002629/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113751620014002629"
- },
- {
-  "id": "2113754577258352699",
-  "title": "Interactive Rubik's cube with synchronized 3D views",
-  "title_zh": "支持同步视图的 3D 交互式魔方",
-  "category": "3d-scene",
-  "author": {
-   "handle": "eandualem",
-   "name": "Elias Andualem"
-  },
-  "postUrl": "https://x.com/eandualem/status/2113754577258352699",
-  "createdAt": "2026-10-23T22:08:57.000Z",
-  "durationMs": 19566,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113754577258352699/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2113754577258352699/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2113754577258352699"
  },
  {
   "id": "2113755557182267586",
@@ -2642,24 +2587,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114003834393723033"
  },
  {
-  "id": "2114011532145344826",
-  "title": "Three.js football field comparison across four models",
-  "title_zh": "四款模型生成 Three.js 橄榄球场对比",
-  "category": "comparison",
-  "author": {
-   "handle": "wikiwayne",
-   "name": "Wayne Lowry"
-  },
-  "postUrl": "https://x.com/wikiwayne/status/2114011532145344826",
-  "createdAt": "2026-10-24T15:10:00.000Z",
-  "durationMs": 122926,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114011532145344826/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114011532145344826/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114011532145344826"
- },
- {
   "id": "2114014134480372210",
   "title": "Procedural 3D model generated with bpy",
   "title_zh": "使用bpy程序化生成的3D模型",
@@ -2879,24 +2806,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114092835729445213"
  },
  {
-  "id": "2114136102399607204",
-  "title": "A Three.js snow globe with falling snowflakes",
-  "title_zh": "Three.js雪花球与飘落雪花",
-  "category": "3d-scene",
-  "author": {
-   "handle": "wikiwayne",
-   "name": "Wayne Lowry"
-  },
-  "postUrl": "https://x.com/wikiwayne/status/2114136102399607204",
-  "createdAt": "2026-10-24T23:25:00.000Z",
-  "durationMs": 29056,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114136102399607204/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114136102399607204/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114136102399607204"
- },
- {
   "id": "2114149692523311578",
   "title": "Passion flower comparison between DeepSeek and Kimi",
   "title_zh": "DeepSeek与Kimi西番莲渲染对比",
@@ -2913,24 +2822,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114149692523311578/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114149692523311578"
- },
- {
-  "id": "2114165913578778832",
-  "title": "Weapon rigging and swing animation test",
-  "title_zh": "武器绑定与挥动动画测试",
-  "category": "3d-scene",
-  "author": {
-   "handle": "atomtanstudio",
-   "name": "Rich · Atom Tan Studio"
-  },
-  "postUrl": "https://x.com/atomtanstudio/status/2114165913578778832",
-  "createdAt": "2026-10-25T01:23:27.000Z",
-  "durationMs": 61400,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114165913578778832/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114165913578778832/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114165913578778832"
  },
  {
   "id": "2114170540391096407",
@@ -3789,24 +3680,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114821160235885004"
  },
  {
-  "id": "2114826074614100315",
-  "title": "Eiffel Tower 3D model comparison across four models",
-  "title_zh": "四款模型生成埃菲尔铁塔 3D 效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "Bhavani_00007",
-   "name": "Bhavy☄️"
-  },
-  "postUrl": "https://x.com/Bhavani_00007/status/2114826074614100315",
-  "createdAt": "2026-10-26T21:06:42.000Z",
-  "durationMs": 15000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114826074614100315/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2114826074614100315/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2114826074614100315"
- },
- {
   "id": "2114877816311541921",
   "title": "Japanese pixel-art street corner model comparison",
   "title_zh": "日式像素风街角生成对比测试",
@@ -4443,24 +4316,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2115828001837359209"
  },
  {
-  "id": "2115900781970788627",
-  "title": "Mars colony survival simulator in spreadsheet",
-  "title_zh": "电子表格中的火星殖民地生存模拟器",
-  "category": "comparison",
-  "author": {
-   "handle": "coastyai",
-   "name": "CoArena (YC S26)"
-  },
-  "postUrl": "https://x.com/coastyai/status/2115900781970788627",
-  "createdAt": "2026-10-29T20:17:12.000Z",
-  "durationMs": 30233,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2115900781970788627/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2115900781970788627/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2115900781970788627"
- },
- {
   "id": "2115957714203332616",
   "title": "Flying Tesla Roadster 3D game comparison",
   "title_zh": "飞行特斯拉 3D 游戏开发对比",
@@ -4604,24 +4459,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2116280067315618272/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2116280067315618272"
- },
- {
-  "id": "2116375636994621816",
-  "title": "Three frontier models tested on storyboard generation",
-  "title_zh": "三大前沿模型的分镜故事板生成测试对比",
-  "category": "comparison",
-  "author": {
-   "handle": "laura_llin",
-   "name": "Laura Lin"
-  },
-  "postUrl": "https://x.com/laura_llin/status/2116375636994621816",
-  "createdAt": "2026-10-31T03:44:06.000Z",
-  "durationMs": 30000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2116375636994621816/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2116375636994621816/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2116375636994621816"
  },
  {
   "id": "2116429103645806643",
@@ -4844,24 +4681,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117354881950650743"
  },
  {
-  "id": "2117564658953675051",
-  "title": "Multilingual inconsistency test in 3D island generation",
-  "title_zh": "3D岛屿生成的跨语言一致性测试",
-  "category": "comparison",
-  "author": {
-   "handle": "SKYEVAL_AI",
-   "name": "SKYEVAL"
-  },
-  "postUrl": "https://x.com/SKYEVAL_AI/status/2117564658953675051",
-  "createdAt": "2026-11-03T10:28:51.000Z",
-  "durationMs": 25483,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117564658953675051/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117564658953675051/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117564658953675051"
- },
- {
   "id": "2117872506749297151",
   "title": "Voxel pagoda generation comparison across models",
   "title_zh": "多模型3D体素宝塔生成对比",
@@ -4878,24 +4697,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117872506749297151/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117872506749297151"
- },
- {
-  "id": "2117883443669307569",
-  "title": "The slap meme parodying AI model competition",
-  "title_zh": "恶搞AI模型竞争的巴掌模因视频",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "rdominguezibar",
-   "name": "Ruben"
-  },
-  "postUrl": "https://x.com/rdominguezibar/status/2117883443669307569",
-  "createdAt": "2026-11-04T07:35:35.000Z",
-  "durationMs": 38848,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117883443669307569/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117883443669307569/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117883443669307569"
  },
  {
   "id": "2117951147239682360",
@@ -4933,24 +4734,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117973135165370492/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117973135165370492"
- },
- {
-  "id": "2117990074663268413",
-  "title": "First-Person 3D Cafe Game in Three.js",
-  "title_zh": "使用Three.js构建的第一人称3D咖啡厅经营游戏",
-  "category": "game",
-  "author": {
-   "handle": "KimiAI_Studio",
-   "name": "Kimi AI Studio"
-  },
-  "postUrl": "https://x.com/KimiAI_Studio/status/2117990074663268413",
-  "createdAt": "2026-11-04T14:39:18.000Z",
-  "durationMs": 73300,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117990074663268413/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2117990074663268413/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2117990074663268413"
  },
  {
   "id": "2118033077121524129",
@@ -5023,24 +4806,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2118054521800982963/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2118054521800982963"
- },
- {
-  "id": "2118059586448134519",
-  "title": "Interactive 3D machine learning app with study sheets",
-  "title_zh": "支持学习讲义的交互式3D机械学习应用",
-  "category": "ui-demo",
-  "author": {
-   "handle": "Astrodevil_",
-   "name": "Mr. Ånand"
-  },
-  "postUrl": "https://x.com/Astrodevil_/status/2118059586448134519",
-  "createdAt": "2026-11-04T19:15:31.000Z",
-  "durationMs": 59933,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2118059586448134519/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2118059586448134519/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2118059586448134519"
  },
  {
   "id": "2118059786944369107",
@@ -5403,25 +5168,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119139816608616756"
  },
  {
-  "id": "2119148382157705380",
-  "title": "Sonic the Hedgehog running in Death Egg Zone",
-  "title_zh": "索尼克在死蛋基地奔跑渲染图",
-  "category": "3d-scene",
-  "author": {
-   "handle": "luksamuk",
-   "name": "Lucas Vieira"
-  },
-  "postUrl": "https://x.com/luksamuk/status/2119148382157705380",
-  "createdAt": "2026-11-07T19:22:00.000Z",
-  "durationMs": 4559,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119148382157705380/video.mp4",
-  "promptShared": true,
-  "promptText": "Working with MiniMax H3 today... rendered Sonic on Death Egg Zone.\n\nWhat I wanted to see here is whether I could use P-H3-Image (basically MiniMax H3 adapted so it produces an image instead of a video) with similar prompts and with my prompt enhancer / LoRA selector. And here's the results.\n\nSome extra stuff:\nPrompt enhancer: Kimi K3.1 Pro\nLoRA selector: Liquid AI d1-2B\nOriginal enhanced prompt: \"Faça uma imagem realista do Sonic The Hedgehog (use o estilo dos jogos 3D, e não do filme) correndo pela Death Egg Zone. Não renderize nenhum ring ou coletável, apenas o Sonic correndo pela fase. Mostre bastante do fundo, e ao renderizar o Sonic, use a representação clássica em que os braços dele não são azuis.\"\nResolutions: 2560x1440 for image, 1344x768 for video.\nVideo generation was accelerated using enhanced with an 8-step LoRA (MiniMax-H3-FL2VA-Acc-8Step_pruned_comfy). d1-2B also selected \"h3_camera_motion_v3297480\" to help with camera movement.\n\nEverything running under WanGP.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119148382157705380/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119148382157705380"
- },
- {
   "id": "2119190155001307561",
   "title": "Billionaire yacht created with Kimi K3.1 Pro",
   "title_zh": "Kimi K3.1 Pro 生成的亿万富翁游艇",
@@ -5438,24 +5184,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119190155001307561/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119190155001307561"
- },
- {
-  "id": "2119256260100907064",
-  "title": "One-shot artwork generated using Devin CLI",
-  "title_zh": "通过Devin CLI单次生成的艺术作品",
-  "category": "ui-demo",
-  "author": {
-   "handle": "JustinGorya",
-   "name": "Justin"
-  },
-  "postUrl": "https://x.com/JustinGorya/status/2119256260100907064",
-  "createdAt": "2026-11-08T02:30:40.000Z",
-  "durationMs": 42300,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119256260100907064/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119256260100907064/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119256260100907064"
  },
  {
   "id": "2119364713930690712",
@@ -5528,24 +5256,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119460644978373075/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119460644978373075"
- },
- {
-  "id": "2119461858851623110",
-  "title": "Photorealism and VFX benchmark comparison",
-  "title_zh": "写实渲染与视觉特效基准测试对比",
-  "category": "comparison",
-  "author": {
-   "handle": "NextGenAIVoult",
-   "name": "NextGen AI Videos"
-  },
-  "postUrl": "https://x.com/NextGenAIVoult/status/2119461858851623110",
-  "createdAt": "2026-11-08T16:07:39.000Z",
-  "durationMs": 14860,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119461858851623110/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2119461858851623110/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2119461858851623110"
  },
  {
   "id": "2119492066984050722",
@@ -5834,42 +5544,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120547827054940497/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2120547827054940497"
- },
- {
-  "id": "2120562198481138173",
-  "title": "Three models generating stroke by stroke paintings",
-  "title_zh": "三款模型逐笔将照片转为绘画对比",
-  "category": "comparison",
-  "author": {
-   "handle": "wikiwayne",
-   "name": "Wayne Lowry"
-  },
-  "postUrl": "https://x.com/wikiwayne/status/2120562198481138173",
-  "createdAt": "2026-11-11T17:00:00.000Z",
-  "durationMs": 73566,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120562198481138173/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120562198481138173/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2120562198481138173"
- },
- {
-  "id": "2120567614577746344",
-  "title": "Dragon generation comparison across four AI models",
-  "title_zh": "四种AI模型生成龙的效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "Beliy_95",
-   "name": "Beliy"
-  },
-  "postUrl": "https://x.com/Beliy_95/status/2120567614577746344",
-  "createdAt": "2026-11-11T17:21:32.000Z",
-  "durationMs": 9283,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120567614577746344/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2120567614577746344/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2120567614577746344"
  },
  {
   "id": "2120582955710238799",
@@ -7164,6 +6838,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127824088123207897"
  },
  {
+  "id": "2127885172196393415",
+  "title": "Ergo added to Spectrobench benchmark comparison",
+  "title_zh": "Ergo加入Spectrobench基准测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "SSHCodes",
+   "name": "SSH"
+  },
+  "postUrl": "https://x.com/SSHCodes/status/2127885172196393415",
+  "createdAt": "2026-12-01T21:58:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127885172196393415/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2127885172196393415/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2127885172196393415"
+ },
+ {
   "id": "2127926661362704552",
   "title": "Stone fountain comparison between Ergo and Kimi K3.1 Pro",
   "title_zh": "Ergo与Kimi K3.1 Pro石喷泉生成对比",
@@ -7272,5 +6964,312 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196808031756799/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128196808031756799"
+ },
+ {
+  "id": "2128592603335798876",
+  "title": "A whale breaching scene compared across four models",
+  "title_zh": "四款模型生成鲸鱼跃出水面场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2128592603335798876",
+  "createdAt": "2026-12-03T20:49:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128592603335798876/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128592603335798876/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128592603335798876"
+ },
+ {
+  "id": "2128670628949422434",
+  "title": "Zebra test comparison across four AI models",
+  "title_zh": "四款AI模型的斑马测试前端与物理对比",
+  "category": "comparison",
+  "author": {
+   "handle": "meishengsimon",
+   "name": "seteiro"
+  },
+  "postUrl": "https://x.com/meishengsimon/status/2128670628949422434",
+  "createdAt": "2026-12-04T02:00:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128670628949422434/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128670628949422434/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128670628949422434"
+ },
+ {
+  "id": "2128850963238920537",
+  "title": "Benchmarking Ergo against frontier models in 3D tasks",
+  "title_zh": "Ergo与前沿模型在3D任务中的对比基准",
+  "category": "comparison",
+  "author": {
+   "handle": "Stefan_3D_AI",
+   "name": "Stefan 3D AI"
+  },
+  "postUrl": "https://x.com/Stefan_3D_AI/status/2128850963238920537",
+  "createdAt": "2026-12-04T13:56:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128850963238920537/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128850963238920537/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128850963238920537"
+ },
+ {
+  "id": "2128858756360605966",
+  "title": "Rendering Sagrada Familia across three AI models",
+  "title_zh": "三款AI模型渲染圣家堂的基准测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "vipulgupta2048",
+   "name": "Vipul Gupta"
+  },
+  "postUrl": "https://x.com/vipulgupta2048/status/2128858756360605966",
+  "createdAt": "2026-12-04T14:27:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128858756360605966/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128858756360605966/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128858756360605966"
+ },
+ {
+  "id": "2128876849803501776",
+  "title": "Fourteen models generating a Boeing 747 in Blender",
+  "title_zh": "14个模型在Blender中生成波音747",
+  "category": "comparison",
+  "author": {
+   "handle": "calebfahlgren",
+   "name": "Caleb"
+  },
+  "postUrl": "https://x.com/calebfahlgren/status/2128876849803501776",
+  "createdAt": "2026-12-04T15:39:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128876849803501776/video.mp4",
+  "promptShared": true,
+  "promptText": "Boeing Bench: I gave 14 models one prompt, build the best Boeing 747 you can in Blender ✈️\n\nFable 5.2 and Opus 5.5, GPT-6.2 Astra and Sol, Inkling 2, Kimi K3.1 Pro, DeepSeek V4.1, MiniMax M3.1, Hy4.\n\nToday I'm open-sourcing every agent trace from it.\nhttps://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench-traces",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128876849803501776/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128876849803501776"
+ },
+ {
+  "id": "2128964058040934491",
+  "title": "Testing 19 open models with Factory Droid",
+  "title_zh": "使用Factory Droid测试19款开源模型",
+  "category": "comparison",
+  "author": {
+   "handle": "nebiusai",
+   "name": "Nebius"
+  },
+  "postUrl": "https://x.com/nebiusai/status/2128964058040934491",
+  "createdAt": "2026-12-04T21:26:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128964058040934491/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128964058040934491/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128964058040934491"
+ },
+ {
+  "id": "2128998434380091488",
+  "title": "Four AI models generating a polar bear",
+  "title_zh": "四款AI模型生成北极熊效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "aifindr",
+   "name": "Findr"
+  },
+  "postUrl": "https://x.com/aifindr/status/2128998434380091488",
+  "createdAt": "2026-12-04T23:42:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128998434380091488/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128998434380091488/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2128998434380091488"
+ },
+ {
+  "id": "2129095055961186409",
+  "title": "MiniMax M4 versus Kimi pagoda 3D test",
+  "title_zh": "MiniMax M4对比Kimi宝塔3D生成测试",
+  "category": "comparison",
+  "author": {
+   "handle": "0xironyAditya",
+   "name": "irony.aditya"
+  },
+  "postUrl": "https://x.com/0xironyAditya/status/2129095055961186409",
+  "createdAt": "2026-12-05T06:06:32.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129095055961186409/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129095055961186409/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129095055961186409"
+ },
+ {
+  "id": "2129229443583660411",
+  "title": "PinchDrop mixed reality photo toss demo",
+  "title_zh": "PinchDrop混合现实投掷照片演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "xbh_artist",
+   "name": "Bihe Xi"
+  },
+  "postUrl": "https://x.com/xbh_artist/status/2129229443583660411",
+  "createdAt": "2026-12-05T15:00:33.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129229443583660411/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129229443583660411/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129229443583660411"
+ },
+ {
+  "id": "2129261751074177089",
+  "title": "Christmas snow globe scene in VR",
+  "title_zh": "PICO头显中的圣诞雪花玻璃球场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "xbh_artist",
+   "name": "Bihe Xi"
+  },
+  "postUrl": "https://x.com/xbh_artist/status/2129261751074177089",
+  "createdAt": "2026-12-05T17:08:55.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129261751074177089/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129261751074177089/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129261751074177089"
+ },
+ {
+  "id": "2129355922900197645",
+  "title": "AI models drawing a dog on a bike",
+  "title_zh": "多款AI模型生成骑自行车的狗对比",
+  "category": "comparison",
+  "author": {
+   "handle": "aifindr",
+   "name": "Findr"
+  },
+  "postUrl": "https://x.com/aifindr/status/2129355922900197645",
+  "createdAt": "2026-12-05T23:23:08.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129355922900197645/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129355922900197645/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129355922900197645"
+ },
+ {
+  "id": "2129837921381614069",
+  "title": "Roblox Spy Aura model animation and visual effects",
+  "title_zh": "Roblox间谍光环模型动画与特效",
+  "category": "particles",
+  "author": {
+   "handle": "miniansoti",
+   "name": "Miniiii"
+  },
+  "postUrl": "https://x.com/miniansoti/status/2129837921381614069",
+  "createdAt": "2026-12-07T07:18:25.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129837921381614069/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129837921381614069/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129837921381614069"
+ },
+ {
+  "id": "2129919352610648515",
+  "title": "Evolved neural network racing against Kimi K3.1 Pro",
+  "title_zh": "神经进化网络赛车挑战Kimi K3.1 Pro",
+  "category": "comparison",
+  "author": {
+   "handle": "arjunkshah21",
+   "name": "Arjun Shah"
+  },
+  "postUrl": "https://x.com/arjunkshah21/status/2129919352610648515",
+  "createdAt": "2026-12-07T12:42:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129919352610648515/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129919352610648515/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129919352610648515"
+ },
+ {
+  "id": "2129925314939609397",
+  "title": "Visual coding benchmark preview in WebGL2",
+  "title_zh": "WebGL2视觉代码评测基准预览",
+  "category": "3d-scene",
+  "author": {
+   "handle": "ivanfioravanti",
+   "name": "Ivan Fioravanti"
+  },
+  "postUrl": "https://x.com/ivanfioravanti/status/2129925314939609397",
+  "createdAt": "2026-12-07T13:05:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129925314939609397/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129925314939609397/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129925314939609397"
+ },
+ {
+  "id": "2129971442616041589",
+  "title": "Multi-model comparison of goose riding scooter",
+  "title_zh": "多模型对比：骑滑板车的鹅",
+  "category": "comparison",
+  "author": {
+   "handle": "AI__Avenger",
+   "name": "Jim Parker"
+  },
+  "postUrl": "https://x.com/AI__Avenger/status/2129971442616041589",
+  "createdAt": "2026-12-07T16:08:59.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129971442616041589/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2129971442616041589/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2129971442616041589"
+ },
+ {
+  "id": "2130081729234825618",
+  "title": "Snowboarding corgi comparison across four AI models",
+  "title_zh": "四款模型生成单板滑雪柯基的对比",
+  "category": "comparison",
+  "author": {
+   "handle": "aifindr",
+   "name": "Findr"
+  },
+  "postUrl": "https://x.com/aifindr/status/2130081729234825618",
+  "createdAt": "2026-12-07T23:27:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2130081729234825618/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2130081729234825618/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2130081729234825618"
+ },
+ {
+  "id": "2130083558727540881",
+  "title": "Serving Kimi K3.1 Pro on Mac cluster",
+  "title_zh": "多机集群本地部署Kimi K3.1 Pro演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "Kurcide",
+   "name": "Marc Seal"
+  },
+  "postUrl": "https://x.com/Kurcide/status/2130083558727540881",
+  "createdAt": "2026-12-07T23:34:30.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2130083558727540881/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2130083558727540881/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/kimi-k3-1/2130083558727540881"
  }
 ]
